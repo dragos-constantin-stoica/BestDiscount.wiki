@@ -6,8 +6,9 @@ The hardware
 - [[Pipsta - NonoPi 2]]
 
 The software
-- CouchDB
-- Python for Pipsta
-- Mobile client for final users
-- Mobile application for administrators
-- Web platform for communication
+- [CouchDB with Python external process](https://wiki.apache.org/couchdb/ExternalProcesses)
+- [Python code samples for Pipsta](https://bitbucket.org/ablesystems/pipsta/src)
+- [CouchDB Documentation v1.6](http://docs.couchdb.org/en/1.6.1/)
+- Mobile application final user mode
+- Mobile application administrator mode
+- Web platform for message management
