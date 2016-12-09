@@ -18,4 +18,4 @@ Open connection
 IP: 192.168.8.1
 ```
 The users must connect to this AP before using the thermal printer. The user may connect via smart phones, tablets or any device with WiFi and an application capable to issue a GET request.
-CouchDB is accessible via http://192.168.8.1:5984/_utils
+CouchDB is accessible via http://192.168.8.1:5984/_utils or http://127.0.0.1:5984/_utils/fauxton/index.html
